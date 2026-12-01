@@ -41,7 +41,8 @@
 <p>La información no se vende, no se usa para publicidad y no se usa para crear perfiles de personas.</p>
 
 <h2>5. Con quién se comparte</h2>
-<p>Para preparar los borradores, el texto de los comentarios y el título y la descripción del video se envían a <b>OpenAI</b>, un proveedor de modelos de lenguaje, a través de su API. OpenAI procesa esa información según su propia <a href="https://openai.com/policies/privacy-policy">política de privacidad</a>. No se comparte información con nadie más.</p>
+<p>Para preparar los borradores, el texto de los comentarios y el título y la descripción del video se envían a <b>OpenAI</b>, un proveedor de modelos de lenguaje, a través de su API. OpenAI procesa esa información según su propia <a href="https://openai.com/policies/privacy-policy">política de privacidad</a>.</p>
+<p>De vez en cuando, el dueño del canal comparte el historial de revisión (ver sección 6) con <b>Anthropic</b> (Claude), otro proveedor de modelos de lenguaje, para mejorar las instrucciones de estilo y los datos científicos que usa la Herramienta. Anthropic procesa esa información según su propia <a href="https://www.anthropic.com/legal/privacy">política de privacidad</a>. No se comparte información con nadie más.</p>
 
 <h2>6. Dónde se guarda y cuánto tiempo</h2>
 <p>La Herramienta no tiene servidores ni bases de datos externas. En el computador del dueño del canal se guardan:</p>
@@ -49,8 +50,9 @@
   <li>El permiso de acceso de Google (token de OAuth), para no pedir el inicio de sesión cada vez.</li>
   <li>Una lista con los identificadores de los comentarios ya respondidos o descartados, para no responderlos dos veces.</li>
   <li>Un historial corto de las últimas respuestas publicadas, para evitar repetir frases.</li>
+  <li>Un historial de revisión de los últimos 30 días (comentario, nombre público del autor, título del video, borrador sugerido y lo que el dueño decidió), para mejorar la calidad de las respuestas.</li>
 </ul>
-<p>Los comentarios y los borradores solo se mantienen en la memoria mientras la Herramienta está abierta y se descartan al cerrarla. Cada identificador guardado lleva su fecha: cuando cumple 30 días, la Herramienta consulta de nuevo a YouTube; si el comentario ya no existe, el identificador se borra, y si sigue existiendo, se actualiza.</p>
+<p>Fuera del historial de revisión, los comentarios y los borradores solo se mantienen en la memoria mientras la Herramienta está abierta. Cada vez que se abre la Herramienta, borra del historial de revisión todo lo que tenga más de 30 días. Cada identificador guardado lleva su fecha: cuando cumple 30 días, la Herramienta consulta de nuevo a YouTube; si el comentario ya no existe, el identificador se borra, y si sigue existiendo, se actualiza.</p>
 
 <h2>7. Cómo eliminar los datos y retirar el permiso</h2>
 <ul>
@@ -80,9 +82,9 @@
 <h3>How data is used</h3>
 <p>To show the owner unanswered comments, to draft replies that the owner reviews, edits and approves, and to post only the replies the owner approves. Data is never sold, used for advertising or used for profiling.</p>
 <h3>Sharing</h3>
-<p>To draft replies, the comment text and the video title and description are sent to <b>OpenAI</b> through its API and processed under OpenAI's <a href="https://openai.com/policies/privacy-policy">privacy policy</a>. No data is shared with anyone else.</p>
+<p>To draft replies, the comment text and the video title and description are sent to <b>OpenAI</b> through its API and processed under OpenAI's <a href="https://openai.com/policies/privacy-policy">privacy policy</a>. From time to time, the channel owner shares the review history (see below) with <b>Anthropic</b> (Claude), another language model provider, to improve the Tool's style instructions and science facts; Anthropic processes it under its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. No data is shared with anyone else.</p>
 <h3>Storage and retention</h3>
-<p>The Tool has no servers or external databases. Stored only on the owner's computer: the Google OAuth token, a list of IDs of comments already answered or dismissed (to avoid duplicate replies), and a short history of recently posted replies (to avoid repeating phrases). Comments and drafts are kept in memory only while the Tool is open. Every stored ID carries a date: after 30 days the Tool checks it again with YouTube and deletes it if the comment no longer exists, or refreshes it if it does.</p>
+<p>The Tool has no servers or external databases. Stored only on the owner's computer: the Google OAuth token, a list of IDs of comments already answered or dismissed (to avoid duplicate replies), a short history of recently posted replies (to avoid repeating phrases), and a review history of the last 30 days (comment, author's public display name, video title, suggested draft and the owner's decision) to improve reply quality. Each time the Tool starts, it deletes review history entries older than 30 days. Outside the review history, comments and drafts are kept in memory only while the Tool is open. Every stored ID carries a date: after 30 days the Tool checks it again with YouTube and deletes it if the comment no longer exists, or refreshes it if it does.</p>
 <h3>Deleting data and revoking access</h3>
 <p>The Tool's <b>Disconnect</b> option revokes YouTube access and immediately deletes the token and all stored data. Access can also be revoked at any time via the Google security settings page at <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>; stored data is then deleted within 7 days. If you commented on the channel and want any related data deleted, contact us and we will delete it within 7 days.</p>
 <h3>Contact</h3>
