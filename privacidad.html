@@ -41,8 +41,7 @@
 <p>La información no se vende, no se usa para publicidad y no se usa para crear perfiles de personas.</p>
 
 <h2>5. Con quién se comparte</h2>
-<p>Para preparar los borradores, el texto de los comentarios y el título y la descripción del video se envían a <b>Anthropic</b> (Claude), un proveedor de modelos de lenguaje, a través de su API. Anthropic procesa esa información según su propia <a href="https://www.anthropic.com/legal/privacy">política de privacidad</a>. Si esa opción no está configurada, la Herramienta usa en su lugar la API de <b>OpenAI</b>, que procesa la información según su <a href="https://openai.com/policies/privacy-policy">política de privacidad</a>.</p>
-<p>De vez en cuando, el dueño del canal comparte el historial de revisión (ver sección 6) con <b>Anthropic</b> (Claude), otro proveedor de modelos de lenguaje, para mejorar las instrucciones de estilo y los datos científicos que usa la Herramienta. Anthropic procesa esa información según su propia <a href="https://www.anthropic.com/legal/privacy">política de privacidad</a>. No se comparte información con nadie más.</p>
+<p>Para preparar los borradores, el texto de los comentarios y el título y la descripción del video se envían a <b>Anthropic</b> (Claude), un proveedor de modelos de lenguaje, a través de su API, o a <b>OpenAI</b> si esa opción no está configurada. Cada proveedor procesa esa información según su propia política de privacidad (<a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>). No se comparte información con nadie más.</p>
 
 <h2>6. Dónde se guarda y cuánto tiempo</h2>
 <p>La Herramienta no tiene servidores ni bases de datos externas. En el computador del dueño del canal se guardan:</p>
@@ -50,14 +49,13 @@
   <li>El permiso de acceso de Google (token de OAuth), para no pedir el inicio de sesión cada vez.</li>
   <li>Una lista con los identificadores de los comentarios ya respondidos o descartados, para no responderlos dos veces.</li>
   <li>Un historial corto de las últimas respuestas publicadas, para evitar repetir frases.</li>
-  <li>Un historial de revisión de los últimos 30 días (comentario, nombre público del autor, título del video, borrador sugerido y lo que el dueño decidió), para mejorar la calidad de las respuestas.</li>
 </ul>
-<p>Fuera del historial de revisión, los comentarios y los borradores solo se mantienen en la memoria mientras la Herramienta está abierta. Cada vez que se abre la Herramienta, borra del historial de revisión todo lo que tenga más de 30 días. Cada identificador guardado lleva su fecha: cuando cumple 30 días, la Herramienta consulta de nuevo a YouTube; si el comentario ya no existe, el identificador se borra, y si sigue existiendo, se actualiza.</p>
+<p>Los comentarios y los borradores solo se mantienen en la memoria mientras la Herramienta está abierta y se descartan al cerrarla. Los datos obtenidos de la API de YouTube no se guardan por más de 30 días; la lista de identificadores se revisa y se depura periódicamente.</p>
 
 <h2>7. Cómo eliminar los datos y retirar el permiso</h2>
 <ul>
-  <li>Dentro de la Herramienta, la opción <b>Desconectar</b> retira el permiso de YouTube y borra de inmediato el token y todos los datos guardados.</li>
-  <li>También puedes retirar el acceso en cualquier momento desde la página de configuración de seguridad de Google: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. En ese caso, los datos guardados se borran en un plazo máximo de 7 días.</li>
+  <li>Puedes retirar el acceso de la Herramienta a tu cuenta de Google en cualquier momento desde la página de configuración de seguridad de Google: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</li>
+  <li>Al retirar el permiso o borrar los archivos de la Herramienta del computador, se eliminan el token y los datos guardados.</li>
   <li>Si comentaste en un video del canal y quieres que borremos cualquier dato relacionado contigo, escríbenos y lo eliminamos en un plazo máximo de 7 días.</li>
 </ul>
 
@@ -68,7 +66,7 @@
 <p>Si esta política cambia, actualizaremos la fecha de arriba.</p>
 
 <h2>10. Contacto</h2>
-<p>Para cualquier pregunta sobre esta política: <a href="mailto:yacson32202517@gmail.com">yacson32202517@gmail.com</a>.</p>
+<p>Para cualquier pregunta sobre esta política: <a href="mailto:__CORREO__">__CORREO__</a>.</p>
 
 <section class="en" lang="en">
 <h2>Privacy Policy (English)</h2>
@@ -82,13 +80,13 @@
 <h3>How data is used</h3>
 <p>To show the owner unanswered comments, to draft replies that the owner reviews, edits and approves, and to post only the replies the owner approves. Data is never sold, used for advertising or used for profiling.</p>
 <h3>Sharing</h3>
-<p>To draft replies, the comment text and the video title and description are sent to <b>Anthropic</b> (Claude) through its API and processed under Anthropic's <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>; if that option is not configured, the Tool uses the <b>OpenAI</b> API instead, under OpenAI's <a href="https://openai.com/policies/privacy-policy">privacy policy</a>. From time to time, the channel owner shares the review history (see below) with <b>Anthropic</b> (Claude), another language model provider, to improve the Tool's style instructions and science facts; Anthropic processes it under its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. No data is shared with anyone else.</p>
+<p>To draft replies, the comment text and the video title and description are sent to <b>Anthropic</b> (Claude) through its API, or to <b>OpenAI</b> if that option is not configured, and processed under each provider's privacy policy (<a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>). No data is shared with anyone else.</p>
 <h3>Storage and retention</h3>
-<p>The Tool has no servers or external databases. Stored only on the owner's computer: the Google OAuth token, a list of IDs of comments already answered or dismissed (to avoid duplicate replies), a short history of recently posted replies (to avoid repeating phrases), and a review history of the last 30 days (comment, author's public display name, video title, suggested draft and the owner's decision) to improve reply quality. Each time the Tool starts, it deletes review history entries older than 30 days. Outside the review history, comments and drafts are kept in memory only while the Tool is open. Every stored ID carries a date: after 30 days the Tool checks it again with YouTube and deletes it if the comment no longer exists, or refreshes it if it does.</p>
+<p>The Tool has no servers or external databases. Stored only on the owner's computer: the Google OAuth token, a list of IDs of comments already answered or dismissed (to avoid duplicate replies), and a short history of recently posted replies (to avoid repeating phrases). Comments and drafts are kept in memory only while the Tool is open. Data obtained from YouTube API Services is not stored for more than 30 days; the ID list is reviewed and cleaned periodically.</p>
 <h3>Deleting data and revoking access</h3>
-<p>The Tool's <b>Disconnect</b> option revokes YouTube access and immediately deletes the token and all stored data. Access can also be revoked at any time via the Google security settings page at <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>; stored data is then deleted within 7 days. If you commented on the channel and want any related data deleted, contact us and we will delete it within 7 days.</p>
+<p>Access can be revoked at any time via the Google security settings page at <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. Revoking access or deleting the Tool's files removes the token and stored data. If you commented on the channel and want any related data deleted, contact us and we will delete it within 7 days.</p>
 <h3>Contact</h3>
-<p><a href="mailto:yacson32202517@gmail.com">yacson32202517@gmail.com</a></p>
+<p><a href="mailto:__CORREO__">__CORREO__</a></p>
 </section>
 
 <footer>
